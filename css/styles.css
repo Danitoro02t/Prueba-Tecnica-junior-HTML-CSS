@@ -37,7 +37,7 @@
 
 }
 
-  /* Base compartida: campos y botones */
+  /* campos y botones */
   .input, .btn, .btn-outline {
     padding: 0.75rem 1.25rem;
     border-radius: 9999px;
@@ -70,12 +70,16 @@
   }
   .btn {
     background: var(--acento);
-    color: var(--fondo);
+    color: var(--texto);
     box-shadow: 0 4px 6px -1px color-mix(in srgb, var(--superficie) 30%, transparent);
   }
   .btn:hover { background: var(--superficie); }
 
   .btn-outline { border: 1px solid var(--acento); color: var(--acento); }
   .btn-outline:hover { background: var(--acento); color: var(--texto); }
+
+  html {
+  scroll-behavior: smooth;
+}
 
 
