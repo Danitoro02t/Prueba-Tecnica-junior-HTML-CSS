@@ -9,6 +9,7 @@
   --acento:#536925;
   --texto: #FFFFFF;
   --footer: #1E293B;
+  --error: #FF6B6B ;
   --fuente: "Inter", system-ui, sans-serif;
 }
 
@@ -35,3 +36,46 @@
   }
 
 }
+
+  /* Base compartida: campos y botones */
+  .input, .btn, .btn-outline {
+    padding: 0.75rem 1.25rem;
+    border-radius: 9999px;
+    font-size: 0.875rem;
+    transition: 0.15s;
+  }
+
+  /* Campos de texto */
+  .input {
+    width: 100%;
+    border: 1px solid rgb(255 255 255 / 0.15);
+    background: transparent;
+    color: var(--texto);
+  }
+  .input::placeholder { color: var(--secundario); }
+  .input:focus {
+    outline: none;
+    border-color: var(--acento);
+    box-shadow: 0 0 0 2px color-mix(in srgb, var(--superficie) 30%, transparent);
+  }
+
+  /* Botones */
+  .btn, .btn-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .btn {
+    background: var(--acento);
+    color: var(--fondo);
+    box-shadow: 0 4px 6px -1px color-mix(in srgb, var(--superficie) 30%, transparent);
+  }
+  .btn:hover { background: var(--superficie); }
+
+  .btn-outline { border: 1px solid var(--acento); color: var(--acento); }
+  .btn-outline:hover { background: var(--acento); color: var(--texto); }
+
+
