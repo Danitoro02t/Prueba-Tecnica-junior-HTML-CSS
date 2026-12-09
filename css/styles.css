@@ -6,8 +6,8 @@
   --fondo: #0D121C;
   --superficie: #1C2333 ;
   --secundario: #8A93A6 ;
-  --acento:#536925;
-  --texto: #FFFFFF;
+  --acento: #D6F98A;
+  --texto: #ffffff;
   --footer: #1E293B;
   --error: #FF6B6B ;
   --fuente: "Inter", system-ui, sans-serif;
@@ -70,10 +70,10 @@
   }
   .btn {
     background: var(--acento);
-    color: var(--texto);
+    color: var(--superficie);
     box-shadow: 0 4px 6px -1px color-mix(in srgb, var(--superficie) 30%, transparent);
   }
-  .btn:hover { background: var(--superficie); }
+  .btn:hover { background: var(--texto); }
 
   .btn-outline { border: 1px solid var(--acento); color: var(--acento); }
   .btn-outline:hover { background: var(--acento); color: var(--texto); }
