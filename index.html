@@ -7,9 +7,9 @@
 <!--Tailwind-->
 <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   <!-- Estilos -->
-<link rel="stylesheet" href="/css/styles.css">
+<link rel="stylesheet" href="./css/styles.css">
 <!--Icono de la pagina-->
-<link rel="icon" type="image/svg+xml" href="/assets/icons/startup-svgrepo-com.svg" />
+<link rel="icon" type="image/svg+xml" href="/assets/icons/startup-rocket-svgrepo-com.svg" />
 <!--Tipografias Google Fonts-->
 <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,7 +38,7 @@
         <a href="#home" class="nav-link activo">Inicio</a>
         <a href="#about" class="nav-link">Nosotros</a>
         <a href="#services" class="nav-link">Servicios</a>
-        <a href="#questions" class="nav-link">Preguntas</a>
+        <a href="#faq" class="nav-link">Preguntas</a>
         <a href="#testimonials" class="nav-link">Testimonios</a>
         <a href="#prices" class="nav-link">Precios</a>
        
@@ -84,7 +84,7 @@
           </a>
         </div>
         <img src="/assets/img/images.jpeg" width="770" height="602"
-             alt="Ilustracion de dos personas trabajando con portatiles en una mesa compartida del coworking"
+             alt="Ilustracion de una persona trabajando en una computadora con un fondo de código y gráficos"
              class="w-full rounded-2xl">
       </div>
     <!--Servicios-->
@@ -119,6 +119,49 @@
         <h7 class="font-semibold text-(--texto) md:text-base">Acompañamiento</h7>
         <p class="mt-1 text-(--secundario)">Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.</p>
       </article>
+    </div>
+  </div>
+</section>
+<!--Preguntas frecuentes-->
+<section>
+  <section id="faq" class="mx-auto my-12 max-w-2xl space-y-8 text-white">
+    <h2 class="mb-4 text-2xl font-semibold">Preguntas frecuentes</h2>
+
+    <div class="space-y-3">
+      <details class="group rounded-xl border border-white/10 bg-superficie open:border-acento">
+        <summary class="faq-summary flex cursor-pointer items-center justify-between p-4 font-medium group-open:text-texto">
+          <span>¿Cómo me registro en el servicio?</span>
+          <span class="text-xl text-texto group-open:hidden">+</span>
+          <span class="hidden text-xl text-texto group-open:inline">−</span>
+        </summary>
+        <p class="px-4 pb-4 text-sm leading-relaxed text-secundario">
+          Déjanos tu correo y un asesor te contactará en menos de 24 horas.
+        </p>
+      </details>
+
+      <details class="group rounded-xl border border-white/10 bg-superficie open:border-acento">
+        <summary class="faq-summary flex cursor-pointer items-center justify-between p-4 font-medium group-open:text-texto">
+          <span>¿Qué debo preparar antes de empezar?</span>
+          <span class="text-xl text-texto group-open:hidden">+</span>
+          <span class="hidden text-xl text-texto group-open:inline">−</span>
+        </summary>
+        <p class="px-4 pb-4 text-sm leading-relaxed text-secundario">
+          Acceso de lectura a tu repositorio y una breve descripción de tu producto.
+        </p>
+      </details>
+
+      <details class="group rounded-xl border border-white/10 bg-superficie open:border-acento">
+        <summary class="faq-summary flex cursor-pointer items-center justify-between p-4 font-medium group-open:text-texto">
+          <span>¿Mi empresa necesita un equipo técnico propio?</span>
+          <span class="text-xl text-secundario group-open:hidden">+</span>
+          <span class="hidden text-xl text-secundario group-open:inline">−</span>
+        </summary>
+        <p class="px-4 pb-4 text-sm leading-relaxed text-secundario">
+          No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.
+        </p>
+      </details>
+
+    </section>
     </div>
   </div>
 </section>
