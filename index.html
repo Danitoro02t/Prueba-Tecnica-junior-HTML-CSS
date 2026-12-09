@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang ="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Vallhalla Software</title>
+<!--Tailwind-->
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <!-- Estilos -->
+<link rel="stylesheet" href="/css/styles.css">
+<!--Tipografias Google Fonts-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    </head>
+    <body class="bg-(--fondo)">
+
+    <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between px-6 py-4 md:py-0">
+      <a href="#" class="text-xl font-bold text-(--acento) md:text-2xl">
+        Vallhalla Software
+      </a>
+
+
+      <!-- Menu móvil  -->
+      <input type="checkbox" id="menu-toggle" class="peer sr-only">
+
+      <label for="menu-toggle"
+             class="inline-flex cursor-pointer items-center gap-2 rounded-full border border-(--acento) px-4 py-2 text-sm font-medium text-(--texto) peer-focus-visible:ring-2 peer-focus-visible:ring-(--acento) md:hidden">
+        <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        Menú
+      </label>
+           <!--indice de pagina-->
+      <nav id="menu" class="hidden w-full flex-col pt-2 peer-checked:flex md:flex md:w-auto md:flex-row md:gap-8 md:pt-0 text-(--texto)">
+        <a href="#inicio" class="nav-link activo">Inicio</a>
+        <a href="#nosotros" class="nav-link">Nosotros</a>
+        <a href="#servicios" class="nav-link">Servicios</a>
+        <a href="#preguntas" class="nav-link">Preguntas</a>
+        <a href="#testimonios" class="nav-link">Testimonios</a>
+        <a href="#precios" class="nav-link">Precios</a>
+       
+      </nav>
+    </div>
+  </header>
+  <!--menu de inicio-->
+  <main>
+    <section>
+    </section>
+  </main>
+    </body>
+</html>
